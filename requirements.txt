@@ -1,0 +1,7 @@
+# Full project dependencies: analysis, models, plots, Streamlit app, and Jupyter Notebook
+numpy
+pandas
+scikit-learn
+matplotlib
+streamlit
+jupyter
